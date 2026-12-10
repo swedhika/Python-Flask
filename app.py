@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def hello():
-    return 'Hello, world!...'
+    return 'Version 2 - Updated Flask Application!'
 
 if __name__ == '__main__':
-    app.run()  
+    app.run(host='0.0.0.0', port=5000)
